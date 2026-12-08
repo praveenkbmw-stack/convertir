@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://convertir.vercel.app/sitemap.xml
